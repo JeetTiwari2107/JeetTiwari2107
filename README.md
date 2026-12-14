@@ -1,35 +1,34 @@
-# Hi, I'm Jeet Tiwari 👋
+# Jeet Tiwari
 
-**CS & Engineering '27 | AI Evaluation, Data Analytics & Full-Stack Builder | Creator of LocalGit Studio**
+## Introduction & what I’m seeking
 
-## Connect & Links
+I’m a B.Tech Computer Science & Engineering student at Silver Oak University, graduating in 2027. I’m seeking internships and early-career opportunities in software engineering, AI evaluation, and data analytics, and I’m open to collaborative projects.
 
-- 🌐 **Portfolio:** [jeet-tiwari-portfolio.pages.dev](https://jeet-tiwari-portfolio.pages.dev/)
-- 💼 **LinkedIn:** [linkedin.com/in/jeet-tiwari](https://www.linkedin.com/in/jeet-tiwari/)
-- 🧩 **LeetCode:** [leetcode.com/u/Jeetiwari](https://leetcode.com/u/Jeetiwari/)
-- ✍️ **Medium:** [medium.com/@jeet2107](https://medium.com/@jeet2107)
-- 🚀 **Contra:** [contra.com/jeet_tiwari_fxevwdnn](https://contra.com/jeet_tiwari_fxevwdnn)
-- 📧 **Email:** [jeettiwari2107@gmail.com](mailto:jeettiwari2107@gmail.com)
+## Featured projects by domain
 
-## About Me
+### Developer tools
+- [LocalGit Studio](https://github.com/JeetTiwari2107/localgit-studio) — a local-first Git workspace for managing real repositories on disk, with optional personal S3 backups.
 
-I'm a problem-first builder pursuing a **B.E. in Computer Science & Engineering ('27)** at **Silver Oak University**, focused on **AI evaluation, AI-enabled applications, data analytics, full-stack development, and cloud technologies**.
+### Community workflows
+- [Vaanix](https://github.com/JeetTiwari2107/Vaanix) — a voice-first daily-work prototype for one India/Anganwadi workflow. It turns a short summary into editable fields for review before saving and uses fictional demo records.
 
-- Previously **AI Trainer, Data & Web Specialist (Freelance)** at **Mercor**, contributing across AI training, data collection/analysis, web development, and digital projects.
-- Previously **Data Specialist** at **CSRBOX × IBM SkillsBuild**, building AI-assisted socioeconomic analytics and interactive dashboards.
+### Data analytics
+- [India Poverty Trends Analysis (2014–2023)](https://jeet-tiwari-portfolio.pages.dev/projects/india-poverty-rate-analysis/) — AI-assisted socioeconomic analysis and interactive Power BI dashboards (CSRBOX × IBM SkillsBuild).
 
-## Featured Work & Open Source
+## Skills with evidence
 
-- **[LocalGit Studio](https://github.com/JeetTiwari2107/Exploring-Tech)** — Local-first Git workspace for managing real repositories on disk alongside VS Code, with optional personal S3 backups and SHA-256 verification.
-- **Open-Source Forks & Explorations:** `debezium`, `debezium-ai-python`, `deepchem`
-- **India Poverty Trends Analysis (2014–2023)** — AI-assisted socioeconomic analytics & interactive Power BI dashboards (CSRBOX × IBM SkillsBuild).
+- **JavaScript, HTML, CSS** — browser interface and review flow in Vaanix.
+- **Git and local-first app design** — real on-disk repository workflows in LocalGit Studio.
+- **Docker Compose, SQL/Postgres, Supabase** — Vaanix local deployment, migrations, and row-level access policies.
+- **Power BI and Excel** — socioeconomic trends analysis and dashboards.
+- **AWS/S3** — optional personal backup workflow in LocalGit Studio.
 
-## Tech Stack
+## Contributions & collaborations
 
-`Python` · `C` · `JavaScript` · `Node.js` · `React` · `Astro` · `Power BI` · `Excel` · `AWS` · `Git` · `Linux` · `Docker`
+Open to collaboration and code review on developer tools, responsible AI evaluation, data analytics and community-oriented software.
 
-## Certifications
+## Contact
 
-- **IBM SkillsBuild** — Applied Artificial Intelligence (AI Agents), Data Analysis with Python, Big Data 101, Data Analytics Using R, Explore Emerging Tech
-- **Amazon Web Services (AWS)** — AWS Academy Graduate: Cloud Foundations
-- **CSRBOX** — Decoding Data: Insights and Impact through Analytics
+- Email: [jeet21tiwari@gmail.com](mailto:jeet21tiwari@gmail.com)
+- LinkedIn: [linkedin.com/in/jeet-tiwari](https://www.linkedin.com/in/jeet-tiwari/)
+- Portfolio: [jeet-tiwari-portfolio.pages.dev](https://jeet-tiwari-portfolio.pages.dev/)
