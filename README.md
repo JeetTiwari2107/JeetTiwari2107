@@ -10,7 +10,7 @@ I’m a B.Tech Computer Science & Engineering student at Silver Oak University, 
 - [LocalGit Studio](https://github.com/JeetTiwari2107/localgit-studio) — a local-first Git workspace for managing real repositories on disk, with optional personal S3 backups.
 
 ### Community workflows
-- [Vaanix](https://github.com/JeetTiwari2107/localgit-studio/tree/main/projects/Vaanix) — a voice-first daily-work prototype for one India/Anganwadi workflow. It turns a short summary into editable fields for review before saving and uses fictional demo records. I’ll update this link to `github.com/JeetTiwari2107/Vaanix` once that repository exists.
+- [Vaanix](https://github.com/JeetTiwari2107/Vaanix) — a voice-first daily-work prototype for one India/Anganwadi workflow. It turns a short summary into editable fields for review before saving and uses fictional demo records.
 
 ### Data analytics
 - [India Poverty Trends Analysis (2014–2023)](https://jeet-tiwari-portfolio.pages.dev/projects/india-poverty-rate-analysis/) — AI-assisted socioeconomic analysis and interactive Power BI dashboards (CSRBOX × IBM SkillsBuild).
