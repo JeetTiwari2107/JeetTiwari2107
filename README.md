@@ -2,7 +2,7 @@
 
 ## Introduction & what I’m seeking
 
-I’m a B.E. Computer Science & Engineering student at Silver Oak University, graduating in 2027. I’m seeking internships and early-career opportunities in software engineering, AI evaluation, and data analytics, and I’m open to collaborative projects.
+I’m a B.Tech Computer Science & Engineering student at Silver Oak University, graduating in 2027. I’m seeking internships and early-career opportunities in software engineering, AI evaluation, and data analytics, and I’m open to collaborative projects.
 
 ## Featured projects by domain
 
@@ -10,10 +10,10 @@ I’m a B.E. Computer Science & Engineering student at Silver Oak University, gr
 - [LocalGit Studio](https://github.com/JeetTiwari2107/localgit-studio) — a local-first Git workspace for managing real repositories on disk, with optional personal S3 backups.
 
 ### Community workflows
-- [Vaanix](https://github.com/JeetTiwari2107/localgit-studio/tree/main/projects/Vaanix) — a voice-first daily-work prototype for one India/Anganwadi workflow. It turns a short summary into editable fields for review before saving and uses fictional demo records.
+- [Vaanix](https://github.com/JeetTiwari2107/localgit-studio/tree/main/projects/Vaanix) — a voice-first daily-work prototype for one India/Anganwadi workflow. It turns a short summary into editable fields for review before saving and uses fictional demo records. I’ll update this link to `github.com/JeetTiwari2107/Vaanix` once that repository exists.
 
 ### Data analytics
-- **India Poverty Trends Analysis (2014–2023)** — AI-assisted socioeconomic analysis and interactive Power BI dashboards (CSRBOX × IBM SkillsBuild).
+- [India Poverty Trends Analysis (2014–2023)](https://jeet-tiwari-portfolio.pages.dev/projects/india-poverty-rate-analysis/) — AI-assisted socioeconomic analysis and interactive Power BI dashboards (CSRBOX × IBM SkillsBuild).
 
 ## Skills with evidence
 
@@ -25,11 +25,10 @@ I’m a B.E. Computer Science & Engineering student at Silver Oak University, gr
 
 ## Contributions & collaborations
 
-- At Mercor, I worked as a freelance AI Trainer, Data & Web Specialist across AI training, data collection and analysis, and web development.
-- Project work with CSRBOX × IBM SkillsBuild focused on socioeconomic analytics and interactive dashboards.
-- I’m open to code reviews and collaboration on developer tools, responsible AI evaluation, data analytics, and community-oriented software.
+Open to collaboration and code review on developer tools, responsible AI evaluation, data analytics and community-oriented software.
 
 ## Contact
 
 - Email: [jeet21tiwari@gmail.com](mailto:jeet21tiwari@gmail.com)
 - LinkedIn: [linkedin.com/in/jeet-tiwari](https://www.linkedin.com/in/jeet-tiwari/)
+- Portfolio: [jeet-tiwari-portfolio.pages.dev](https://jeet-tiwari-portfolio.pages.dev/)
