@@ -7,21 +7,21 @@ I’m a B.Tech Computer Science & Engineering student at Silver Oak University, 
 ## Featured projects by domain
 
 ### Developer tools
-- [LocalGit Studio](https://github.com/JeetTiwari2107/localgit-studio) — a local-first Git workspace for managing real repositories on disk, with optional personal S3 backups.
+- [Repo Workbench](https://github.com/JeetTiwari2107/localgit-studio) — a local-first Git workspace for managing real repositories on disk, with optional personal S3 backups.
 
 ### Community workflows
-- [Vaanix](https://github.com/JeetTiwari2107/Vaanix) — a voice-first daily-work prototype for one India/Anganwadi workflow. It turns a short summary into editable fields for review before saving and uses fictional demo records.
+- [Vanix](https://github.com/JeetTiwari2107/Vaanix) — a voice-first daily-work prototype for one India/Anganwadi workflow. It turns a short summary into editable fields for review before saving and uses fictional demo records.
 
 ### Data analytics
 - [India Poverty Trends Analysis (2014–2023)](https://jeet-tiwari-portfolio.pages.dev/projects/india-poverty-rate-analysis/) — AI-assisted socioeconomic analysis and interactive Power BI dashboards (CSRBOX × IBM SkillsBuild).
 
 ## Skills with evidence
 
-- **JavaScript, HTML, CSS** — browser interface and review flow in Vaanix.
-- **Git and local-first app design** — real on-disk repository workflows in LocalGit Studio.
-- **Docker Compose, SQL/Postgres, Supabase** — Vaanix local deployment, migrations, and row-level access policies.
+- **JavaScript, HTML, CSS** — browser interface and review flow in Vanix.
+- **Git and local-first app design** — real on-disk repository workflows in Repo Workbench.
+- **Docker Compose, SQL/Postgres, Supabase** — Vanix local deployment, migrations, and row-level access policies.
 - **Power BI and Excel** — socioeconomic trends analysis and dashboards.
-- **AWS/S3** — optional personal backup workflow in LocalGit Studio.
+- **AWS/S3** — optional personal backup workflow in Repo Workbench.
 
 ## Contributions & collaborations
 
