@@ -7,21 +7,27 @@ I’m a B.Tech Computer Science & Engineering student at Silver Oak University, 
 ## Featured projects by domain
 
 ### Developer tools
-- [Repo Workbench](https://github.com/JeetTiwari2107/localgit-studio) — a local-first Git workspace for managing real repositories on disk, with optional personal S3 backups.
+- [Repo Workbench](https://github.com/JeetTiwari2107/repo-workbench) — a local-first Git workspace for reviewing changes, staging files, commits, branches and remotes, with optional selected-file S3 snapshots. [Documentation](https://jeettiwari2107.github.io/repo-workbench/).
 
-### Community workflows
-- [Vanix](https://github.com/JeetTiwari2107/Vaanix) — a voice-first daily-work prototype for one India/Anganwadi workflow. It turns a short summary into editable fields for review before saving and uses fictional demo records.
+### Local-first productivity
+- [Vanix](https://github.com/JeetTiwari2107/vanix) — a study notebook developer preview with rich text, multicolor ink, sticky sketches, search and editable archives. [Project showcase](https://jeettiwari2107.github.io/vanix/). Source preview; speech is experimental.
 
 ### Data analytics
+- [India PPP Report](https://github.com/JeetTiwari2107/india-ppp-report) — interactive state comparison, ranking filters and CSV export. [Synthetic demo](https://jeettiwari2107.github.io/india-ppp-report/); all 72 observations are fictional examples, not official economic statistics.
 - [India Poverty Trends Analysis (2014–2023)](https://jeet-tiwari-portfolio.pages.dev/projects/india-poverty-rate-analysis/) — AI-assisted socioeconomic analysis and interactive Power BI dashboards (CSRBOX × IBM SkillsBuild).
+
+### AI workflows & automation
+- [Freelancer Workbench handbook](https://github.com/JeetTiwari2107/freelancer-workbench-handbook) — practical guidance for software, data, research, AI, design and independent professional delivery. Premium workflow tools are separate.
+- [n8n automation examples](https://community.n8n.io/t/the-lead-follow-up-that-shouldn-t-have-been-sent/341313) — tested synthetic workflows for lead validation, duplicates, consent and human review; no live customer messages or bookings.
 
 ## Skills with evidence
 
-- **JavaScript, HTML, CSS** — browser interface and review flow in Vanix.
+- **JavaScript, HTML, CSS** — browser-based notebook, data visualization and local-first Git workflows.
 - **Git and local-first app design** — real on-disk repository workflows in Repo Workbench.
-- **Docker Compose, SQL/Postgres, Supabase** — Vanix local deployment, migrations, and row-level access policies.
+- **Python, data validation and CSV** — reproducible synthetic data visualization.
 - **Power BI and Excel** — socioeconomic trends analysis and dashboards.
-- **AWS/S3** — optional personal backup workflow in Repo Workbench.
+- **AWS/S3** — optional selected-file snapshot workflow in Repo Workbench.
+- **n8n** — tested synthetic workflow validation and pre-dispatch safety checks.
 
 ## Contributions & collaborations
 
