@@ -17,8 +17,8 @@ I’m a B.Tech Computer Science & Engineering student at Silver Oak University, 
 - [India Poverty Trends Analysis (2014–2023)](https://jeet-tiwari-portfolio.pages.dev/projects/india-poverty-rate-analysis/) — AI-assisted socioeconomic analysis and interactive Power BI dashboards (CSRBOX × IBM SkillsBuild).
 
 ### AI workflows & automation
-- **Reply Bot Kit** — an experimental catalog-based support assistant with a shared staff inbox. I’m testing how it handles multilingual questions, sensitive requests and handoffs using fictional records.
-- [GPT Workbench · Freelancer Handbook](https://github.com/JeetTiwari2107/freelancer-workbench-handbook) — a free starting guide for scoping a project, building a sample and checking the delivery. GPT Workbench Pro is a separate paid toolkit.
+- [Reply Bot Kit](https://github.com/JeetTiwari2107/reply-bot-kit) — an experimental catalog-based support assistant with a shared staff inbox. I’m testing how it handles multilingual questions, sensitive requests and handoffs using fictional records.
+- [GPT Workbench · Freelancer Handbook](https://github.com/JeetTiwari2107/gpt-workbench) — a free starting guide for scoping a project, building a sample and checking the delivery. GPT Workbench Pro is a separate paid toolkit.
 - [n8n automation examples](https://community.n8n.io/t/the-lead-follow-up-that-shouldn-t-have-been-sent/341313) — tested synthetic workflows for lead validation, duplicates, consent and human review; no live customer messages or bookings.
 
 ## Skills with evidence
