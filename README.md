@@ -32,6 +32,8 @@ Open to freelance projects, technical writing, collaborations and software engin
 
 For software development, automation, analytics and technical writing:
 
+- [Scoped AI workflow setup and handoff](https://contra.com/s/EqFmbgRe-workbench-pro-or-ai-workflow-setup-and-handoff)
+- [n8n workflow reliability check](https://contra.com/s/m23mNvLm-n8n-workflow-reliability-check)
 - [Portfolio](https://jeet-tiwari-portfolio.pages.dev/)
 - [LinkedIn](https://www.linkedin.com/in/jeet-tiwari/)
 - [Email](mailto:jeet21tiwari@gmail.com)
