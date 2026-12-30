@@ -1,41 +1,37 @@
 # Jeet Tiwari
 
-## Introduction & what I’m seeking
+**Freelance Software Developer | Workflow Automation | Data Analytics**
 
-I’m a B.Tech Computer Science & Engineering student at Silver Oak University, graduating in 2027. I’m seeking internships and early-career opportunities in software engineering, AI evaluation, and data analytics, and I’m open to collaborative projects.
+I build practical software, from local-first developer tools and web applications to automation workflows and interactive data dashboards. My focus is straightforward: reliable functionality, clean interfaces and results people can actually use.
 
-## Featured projects by domain
+Open to freelance projects, technical writing, collaborations and software engineering opportunities. Currently completing my B.Tech in Computer Science & Engineering at Silver Oak University (2027).
 
-### Developer tools
-- [Repo Workbench](https://github.com/JeetTiwari2107/repo-workbench) — a local-first Git workspace for reviewing changes, staging files, commits, branches and remotes, with optional selected-file S3 snapshots. [Documentation](https://jeettiwari2107.github.io/repo-workbench/).
+[Portfolio](https://jeet-tiwari-portfolio.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/jeet-tiwari/)
 
-### Local-first productivity
-- [Vanix](https://github.com/JeetTiwari2107/vanix) — [try the two-page notebook](https://jeettiwari2107.github.io/vanix/). Write, sketch, add sticky notes and download your pages. The full app is private and in development.
+## Selected work
 
-### Data analytics
-- [India PPP Report](https://github.com/JeetTiwari2107/india-ppp-report) — interactive state comparison, ranking filters and CSV export. [Synthetic demo](https://jeettiwari2107.github.io/india-ppp-report/); all 72 observations are fictional examples, not official economic statistics.
-- [India Poverty Trends Analysis (2014–2023)](https://jeet-tiwari-portfolio.pages.dev/projects/india-poverty-rate-analysis/) — AI-assisted socioeconomic analysis and interactive Power BI dashboards (CSRBOX × IBM SkillsBuild).
+- **[Repo Workbench](https://github.com/JeetTiwari2107/repo-workbench)** — A local-first Git workspace for reviewing changes, staging files, managing commits, branches and remotes, with optional selected-file S3 snapshots. [Project site](https://jeettiwari2107.github.io/repo-workbench/).
+- **[Vanix](https://github.com/JeetTiwari2107/vanix)** — A notebook for writing, sketching and organizing ideas. [Try the two-page demo](https://jeettiwari2107.github.io/vanix/). The full app is private and in development.
+- **[Reply Bot Kit](https://github.com/JeetTiwari2107/reply-bot-kit)** — A catalog-based customer-support prototype with multilingual questions, sensitive-request handling and staff handoffs. Tested on fictional records.
+- **[India PPP Report](https://github.com/JeetTiwari2107/india-ppp-report)** — Interactive state comparisons, ranking filters and CSV export. [Demo](https://jeettiwari2107.github.io/india-ppp-report/) uses 72 synthetic observations, not official economic statistics.
+- **[GPT Workbench](https://github.com/JeetTiwari2107/gpt-workbench)** — A free freelancer handbook for project scoping, sample development and delivery checks. GPT Workbench Pro is a separate paid toolkit.
 
-### AI workflows & automation
-- [Reply Bot Kit](https://github.com/JeetTiwari2107/reply-bot-kit) — an experimental catalog-based support assistant with a shared staff inbox. I’m testing how it handles multilingual questions, sensitive requests and handoffs using fictional records.
-- [GPT Workbench · Freelancer Handbook](https://github.com/JeetTiwari2107/gpt-workbench) — a free starting guide for scoping a project, building a sample and checking the delivery. GPT Workbench Pro is a separate paid toolkit.
-- [n8n automation examples](https://community.n8n.io/t/the-lead-follow-up-that-shouldn-t-have-been-sent/341313) — tested synthetic workflows for lead validation, duplicates, consent and human review; no live customer messages or bookings.
+## Analytics and automation
 
-## Skills with evidence
+- **[India Poverty Trends Analysis (2014–2023)](https://jeet-tiwari-portfolio.pages.dev/projects/india-poverty-rate-analysis/)** — Socioeconomic analysis and interactive Power BI dashboards (CSRBOX × IBM SkillsBuild).
+- **[Lead follow-up workflow](https://community.n8n.io/t/the-lead-follow-up-that-shouldn-t-have-been-sent/341313)** — Validating lead records, preventing duplicate outreach, checking consent and routing exceptions for human review. Tested with synthetic data; no live customer messages or bookings.
 
-- **JavaScript, HTML, CSS** — browser-based notebook, data visualization and local-first Git workflows.
-- **Git and local-first app design** — real on-disk repository workflows in Repo Workbench.
-- **Python, data validation and CSV** — reproducible synthetic data visualization.
-- **Power BI and Excel** — socioeconomic trends analysis and dashboards.
-- **AWS/S3** — optional selected-file snapshot workflow in Repo Workbench.
-- **n8n** — tested synthetic workflow validation and pre-dispatch safety checks.
+## Technical skills
 
-## Contributions & collaborations
+- **Web development:** JavaScript, HTML, CSS; local-first interfaces and browser-based tools.
+- **Developer tooling:** Git, repository workflows and optional AWS/S3 snapshots.
+- **Data:** Python, data validation, CSV, Power BI and Excel.
+- **Automation:** n8n workflows, validation and pre-dispatch checks.
 
-Open to collaboration and code review on developer tools, responsible AI evaluation, data analytics and community-oriented software.
+## Work with me
 
-## Contact
+For software development, automation, analytics and technical writing:
 
-- Email: [jeet21tiwari@gmail.com](mailto:jeet21tiwari@gmail.com)
-- LinkedIn: [linkedin.com/in/jeet-tiwari](https://www.linkedin.com/in/jeet-tiwari/)
-- Portfolio: [jeet-tiwari-portfolio.pages.dev](https://jeet-tiwari-portfolio.pages.dev/)
+- [Portfolio](https://jeet-tiwari-portfolio.pages.dev/)
+- [LinkedIn](https://www.linkedin.com/in/jeet-tiwari/)
+- [Email](mailto:jeet21tiwari@gmail.com)
